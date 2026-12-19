@@ -1,0 +1,57 @@
+{
+  "versao": 1,
+  "apps": [
+    {
+      "id": "pulso",
+      "nome": "Pulso",
+      "pacote": "app.pulso.saude",
+      "repositorio": "oscargrs/Pulso",
+      "apk": "Pulso-android-{abi}.apk",
+      "subtitulo": "Água, comida, peso e saúde",
+      "categoria": "Saúde e fitness",
+      "androidMinimo": 8,
+      "chamada": "Seu dia de relance",
+      "frase": "Água, comida, peso e os dados da pulseira num só lugar. Sem conta e sem nuvem.",
+      "descricao": "O Pulso junta num lugar só o que hoje fica espalhado entre o app da pulseira, o Strava e anotações.\n\n• Água: meta diária, botões com os seus copos e garrafas, lembretes e histórico.\n• Comida com IA: escreva o que comeu e o Gemini estima calorias e macros. Dá para corrigir item por item.\n• Peso: várias pesagens por dia, gráfico de evolução, tendência e quanto falta para a meta.\n• Pulseira e relógio: passos, sono e batimentos pelo Health Connect.\n• Bike, caminhada e corrida, com as atividades do Strava.\n• Metas e sequências, modo escuro e backup.\n\nTudo fica no celular: sem conta, sem servidor e sem propaganda.",
+      "cores": ["#2386F0", "#0A5EC4"],
+      "icone": "https://raw.githubusercontent.com/oscargrs/Vitrine/main/catalogo/icones/pulso.png",
+      "capturas": [
+        "https://raw.githubusercontent.com/oscargrs/Pulso/master/docs/tela-hoje.png",
+        "https://raw.githubusercontent.com/oscargrs/Pulso/master/docs/tela-agua.png",
+        "https://raw.githubusercontent.com/oscargrs/Pulso/master/docs/tela-saude.png",
+        "https://raw.githubusercontent.com/oscargrs/Pulso/master/docs/tela-escuro.png"
+      ]
+    },
+    {
+      "id": "clipik",
+      "nome": "Clipik",
+      "pacote": "com.oscargrs.clipik",
+      "repositorio": "oscargrs/Clipik",
+      "apk": "Clipik-android-{abi}.apk",
+      "subtitulo": "Vídeos, músicas e GIFs da internet",
+      "categoria": "Ferramentas",
+      "androidMinimo": 10,
+      "chamada": "É só colar o link",
+      "frase": "Baixe vídeos, músicas em MP3 e GIFs do YouTube, X, Twitch e Instagram.",
+      "descricao": "Cole o link e o Clipik baixa o vídeo na qualidade que você escolher.\n\n• YouTube, X, Twitch e Instagram (reels e posts, inclusive carrosséis).\n• Vídeo em MP4, de 144p a 4K, conforme o que o vídeo oferece.\n• Só a música, em MP3 de 128, 192 ou 320 kbps.\n• Transforme um trecho em GIF animado.\n• Pause um download e continue depois de onde parou.\n\nGrátis, código aberto e sem anúncios.",
+      "cores": ["#2D84FF", "#0F4C9E"],
+      "icone": "https://raw.githubusercontent.com/oscargrs/Vitrine/main/catalogo/icones/clipik.png",
+      "capturas": ["https://raw.githubusercontent.com/oscargrs/Vitrine/main/catalogo/capturas/clipik-inicio.png"]
+    },
+    {
+      "id": "vitrine",
+      "nome": "Vitrine",
+      "pacote": "app.vitrine.loja",
+      "repositorio": "oscargrs/Vitrine",
+      "apk": "Vitrine-android-{abi}.apk",
+      "subtitulo": "A loja dos apps do Oscar",
+      "categoria": "Ferramentas",
+      "androidMinimo": 8,
+      "propria": true,
+      "descricao": "A loja onde você instala e atualiza o Pulso, o Clipik e os próximos apps.",
+      "cores": ["#2386F0", "#7A5CF5"],
+      "icone": "https://raw.githubusercontent.com/oscargrs/Vitrine/main/catalogo/icones/vitrine.png",
+      "capturas": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- Instalar e atualizar os apps da loja, e oferecer a desinstalação -->
+  <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+  <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+  <!-- Android 12+: atualizar sem pedir confirmação os apps que a Vitrine instalou -->
+  <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
+
+  <!--
+    A partir do Android 11, um app só enxerga os outros que declarar aqui. Os apps com ícone
+    na tela inicial bastam: é o caso de todos os da loja, e a lista da loja pode crescer sem
+    precisar de uma versão nova da Vitrine.
+  -->
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.LAUNCHER" />
+    </intent>
+  </queries>
+</manifest>
